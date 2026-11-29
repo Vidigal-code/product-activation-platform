@@ -21,9 +21,9 @@ Esta documentação estática descreve o serviço. Para utilizar a API e o Swagg
 
 [Requisitos e entrega](?lang=pt&menu=pt&id=102) · [Executar localmente](?lang=pt&menu=pt&id=103) · [Arquitetura](?lang=pt&menu=pt&id=105)
 
-## Navegação da documentação com GitPageDocs 0.0.30
+## Navegação da documentação com GitPageDocs 0.0.32
 
-Este guia descreve o runtime GitPageDocs **0.0.30**. A versão documental deste projeto continua **1.0.0**. Atualizar o texto e a configuração não atualiza, por si só, o runtime publicado pelo workflow.
+Este guia descreve o runtime GitPageDocs **0.0.32**. A versão documental deste projeto continua **1.0.0**. Atualizar o texto e a configuração não atualiza, por si só, o runtime publicado pelo workflow.
 
 ### Índice por tags
 
@@ -47,9 +47,9 @@ Ao validar em celular, confira o menu recolhido, alvos de toque, foco por teclad
 
 ## Manutenção da documentação e MCP local
 
-O conteúdo funcional acima descreve este projeto. A configuração do visualizador acompanha o GitPageDocs **0.0.30**; ela não altera a versão da aplicação nem o diretório documental `1.0.0`.
+O conteúdo funcional acima descreve este projeto. A configuração do visualizador acompanha o GitPageDocs **0.0.32**; ela não altera a versão da aplicação nem o diretório documental `1.0.0`.
 
-Com `@gitpagedocs/cli` 0.0.30 instalado, execute na raiz deste repositório:
+Com `@gitpagedocs/cli` 0.0.32 instalado, execute na raiz deste repositório:
 
 ```sh
 gitpagedocs mcp start
@@ -63,7 +63,7 @@ Antes de publicar, valide o JSON, os caminhos de todos os idiomas, o índice e o
 
 O workflow `.github/workflows/gitpagedocs-pages.yml` publica a documentação em `/docs` a partir de `main`, com runtime fixado por commit e redirecionamento na raiz. Preserve esse caminho e os pins de ações ao atualizar o runtime; alterações em outra branch não publicam automaticamente.
 
-O GitPageDocs 0.0.30 usa `performance.mode: "auto"` nos efeitos dos temas: reduz moderadamente a densidade no desktop e usa um orçamento menor abaixo de 768px, mantendo as camadas do tema. Partículas ocultas ficam pausadas e retomam a mesma fase ao mudar a largura. Para manter a densidade completa, mescle `site.backgroundEffects.overrides.performance: { "mode": "full" }` em `gitpagedocs/config.json`; a mesma opção pode ser definida em `site.backgroundEffects.themes[themeId].performance`. Um override explícito de `layers` mantém a contagem completa quando não há mode definido nos overrides. Use `"auto"` explicitamente para aplicar o orçamento também às camadas personalizadas.
+O GitPageDocs 0.0.32 usa `performance.mode: "auto"` nos efeitos dos temas: reduz moderadamente a densidade no desktop e usa um orçamento menor abaixo de 768px, mantendo as camadas do tema. Partículas ocultas ficam pausadas e retomam a mesma fase ao mudar a largura. Para manter a densidade completa, mescle `site.backgroundEffects.overrides.performance: { "mode": "full" }` em `gitpagedocs/config.json`; a mesma opção pode ser definida em `site.backgroundEffects.themes[themeId].performance`. Um override explícito de `layers` mantém a contagem completa quando não há mode definido nos overrides. Use `"auto"` explicitamente para aplicar o orçamento também às camadas personalizadas.
 
 ## Família de tema fixa e modo claro/escuro
 

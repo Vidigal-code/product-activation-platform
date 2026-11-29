@@ -21,9 +21,9 @@ Este sitio estático documenta el servicio. Para utilizar la API y Swagger, inic
 
 [Requisitos y entrega](?lang=es&menu=es&id=102) · [Ejecución local](?lang=es&menu=es&id=103) · [Arquitectura](?lang=es&menu=es&id=105)
 
-## Navegación de la documentación con GitPageDocs 0.0.30
+## Navegación de la documentación con GitPageDocs 0.0.32
 
-Esta guía describe el runtime GitPageDocs **0.0.30**. La versión documental de este proyecto sigue siendo **1.0.0**. Actualizar texto y configuración no actualiza por sí solo el runtime publicado por el workflow.
+Esta guía describe el runtime GitPageDocs **0.0.32**. La versión documental de este proyecto sigue siendo **1.0.0**. Actualizar texto y configuración no actualiza por sí solo el runtime publicado por el workflow.
 
 ### Índice por etiquetas
 
@@ -47,9 +47,9 @@ Al validar en un móvil, revise el menú contraído, las áreas táctiles, el fo
 
 ## Mantenimiento de la documentación y MCP local
 
-El contenido funcional anterior describe este proyecto. La configuración del visor corresponde a GitPageDocs **0.0.30**; no cambia la versión de la aplicación ni el directorio documental `1.0.0`.
+El contenido funcional anterior describe este proyecto. La configuración del visor corresponde a GitPageDocs **0.0.32**; no cambia la versión de la aplicación ni el directorio documental `1.0.0`.
 
-Con `@gitpagedocs/cli` 0.0.30 instalado, ejecute desde la raíz de este repositorio:
+Con `@gitpagedocs/cli` 0.0.32 instalado, ejecute desde la raíz de este repositorio:
 
 ```sh
 gitpagedocs mcp start
@@ -63,7 +63,7 @@ Antes de publicar, valide el JSON, las rutas de todos los idiomas, el índice y 
 
 El workflow `.github/workflows/gitpagedocs-pages.yml` publica la documentación en `/docs` desde `main`, con runtime fijado por commit y redirección en la raíz. Conserve esa ruta y los pins de las acciones al actualizar el runtime; los cambios en otra rama no se publican automáticamente.
 
-GitPageDocs 0.0.30 utiliza `performance.mode: "auto"` para los efectos de los temas: reduce moderadamente la densidad en escritorio y utiliza un presupuesto menor por debajo de 768px, conservando las capas del tema. Las partículas ocultas se pausan y retoman la misma fase al cambiar el ancho. Para mantener la densidad completa, combine `site.backgroundEffects.overrides.performance: { "mode": "full" }` con `gitpagedocs/config.json`; la misma opción está disponible en `site.backgroundEffects.themes[themeId].performance`. Un override explícito de `layers` conserva la cantidad completa cuando no se define mode en los overrides. Seleccione `"auto"` explícitamente para aplicar el presupuesto también a las capas personalizadas.
+GitPageDocs 0.0.32 utiliza `performance.mode: "auto"` para los efectos de los temas: reduce moderadamente la densidad en escritorio y utiliza un presupuesto menor por debajo de 768px, conservando las capas del tema. Las partículas ocultas se pausan y retoman la misma fase al cambiar el ancho. Para mantener la densidad completa, combine `site.backgroundEffects.overrides.performance: { "mode": "full" }` con `gitpagedocs/config.json`; la misma opción está disponible en `site.backgroundEffects.themes[themeId].performance`. Un override explícito de `layers` conserva la cantidad completa cuando no se define mode en los overrides. Seleccione `"auto"` explícitamente para aplicar el presupuesto también a las capas personalizadas.
 
 ## Familia de tema fija y modo claro/oscuro
 
@@ -85,7 +85,7 @@ En 0.0.29, Anterior, Siguiente y Volver arriba quedan dentro de la tarjeta Markd
 
 El icono predeterminado del modo de enfoque es `LuScanEye`, distinto del icono de pantalla completa. Las opciones explícitas de icono o texto siguen disponibles en `site.icons.FocusMode`. Se conservan el foco por teclado, la preferencia de movimiento reducido, las traducciones y las reglas de acceso al contenido. Al cambiar la configuración, comprueba las tres alineaciones, el último párrafo y los límites de navegación en escritorio y móvil.
 
-## Archivos de código fuente y navegación del árbol en GitPageDocs 0.0.30
+## Archivos de código fuente y navegación del árbol en GitPageDocs 0.0.32
 
 Desde 0.0.30, Código fuente reconoce archivos UTF-16LE y UTF-16BE por su marca de orden de bytes (BOM). El visor elimina la marca inicial y conserva acentos, texto de alfabetos no latinos y emoji. Los archivos sin BOM de UTF-16 siguen decodificándose como UTF-8, incluidos los archivos UTF-8 con BOM. Esto corrige la visualización de archivos como un `.gitignore` en UTF-16 sin modificar el archivo del repositorio.
 

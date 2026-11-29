@@ -64,6 +64,20 @@ jobs:
           cp -R gitpagedocs .gitpagedocs-runtime/gitpagedocs
           cp gitpagedocs/icon.svg .gitpagedocs-runtime/frontend/public/icon.svg
 
+      - name: Respeitar modo de documentacao no runtime
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const file = '.gitpagedocs-runtime/frontend/src/shared/lib/repository-search/is-repository-search-enabled.ts';
+          const anchor = 'return env.GITHUB_ACTIONS === "true" || env.GITPAGEDOCS_REPOSITORY_SEARCH === "true";';
+          const source = fs.readFileSync(file, 'utf8');
+          if (!source.includes(anchor)) {
+            throw new Error('Runtime changed: documentation mode patch needs an update.');
+          }
+          const guard = 'if (env.GITPAGEDOCS_REPOSITORY_SEARCH === "false") return false; ';
+          fs.writeFileSync(file, source.replace(anchor, guard + anchor));
+          NODE
+
       - name: Instalar dependências do runtime
         working-directory: .gitpagedocs-runtime
         run: pnpm install --frozen-lockfile
