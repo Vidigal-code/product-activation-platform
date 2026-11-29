@@ -38,7 +38,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Vidigal-code/git-page-docs
-          ref: 6bea7b4f9df2f6497e785edabdab5768c44168e1 # v0.0.31
+          ref: 928eff6f6e33c016d176f2e8ee1497bebf793fa4 # v0.0.32
           path: .gitpagedocs-runtime
           persist-credentials: false
 
