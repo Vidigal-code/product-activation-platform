@@ -89,8 +89,7 @@ jobs:
       - name: Preparar endereço público
         run: |
           mkdir -p .pages/docs
-          cp -R .gitpagedocs-runtime/frontend/out/_next .pages/docs/
-          cp .gitpagedocs-runtime/frontend/out/{index.html,index.txt,404.html,icon.svg} .pages/docs/
+          cp -R .gitpagedocs-runtime/frontend/out/. .pages/docs/
           touch .pages/.nojekyll
           printf '%s' '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=./docs/"><title>Product Activation Platform</title><a href="./docs/">Documentação</a></html>' > .pages/index.html
 
