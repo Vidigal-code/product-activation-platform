@@ -11,6 +11,8 @@ Serviço de ativação de produtos com API REST, processamento persistente e Pos
 
 [Read the documentation](https://vidigal-code.github.io/product-activation-platform/docs/), available in Portuguese, English and Spanish.
 
+The documentation viewer and official layouts are pinned to GitPageDocs `v0.0.33`. Layout settings use the official `gitpagelayouts/config.json` catalog, which contains `base`, `layouts` and `fallbackLayoutIds`. The upstream `gitpagelayouts/templates/`, `gitpagelayouts/docs/` and `gitpagelayouts/README.md` remain available. `pnpm run layouts:sync` regenerates templates and layout documentation from that catalog.
+
 Receive activation requests, keep their status and call an external provider. The implementation uses Java 21, Spring Boot 3.5.16, Spring MVC, Spring Data JPA/Hibernate, PostgreSQL 17, Flyway, Bean Validation and Maven Wrapper. Tests use JUnit 5, Mockito, Testcontainers and WireMock. Spring Boot manages compatible dependency versions; explicit overrides are listed in `pom.xml`.
 
 The required challenge scope is creation, lookup, duplicate prevention under concurrency, provider integration, safe errors, security design, tests, production analysis, Docker and execution instructions. Selected improvements include durable asynchronous processing, leases, stale-worker protection, JWT authorization, correlation, health checks, migrations and CI. The [requirements matrix](docs/requirements.md) separates required functionality from optional improvements.
